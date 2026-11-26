@@ -15,10 +15,10 @@ ArcGIS の開発キットを使用して開発を行う場合は ArcGIS 開発�
 ## 動作環境
 下記の環境で、Visual Studio のプロジェクト作成/動作確認を行っています。
 
-* OS：Windows 11 21H2
-* 開発環境：Visual Studio 2022 17.8.3
-* .NET SDK/フレームワーク：.NET 8.0.100
-* SDK：ArcGIS Maps SDK for .NET 200.3
+* OS：Windows 11 25H2
+* 開発環境：Visual Studio 2026 18.21.2
+* .NET SDK/フレームワーク：.NET 10.0.19041.0
+* SDK：ArcGIS Maps SDK for .NET 300.1
 
 ArcGIS Maps SDK for .NET がサポートしている環境については、[動作環境](https://www.esrij.com/products/arcgis-maps-sdk-for-dotnet/spec/) ページをご確認ください。
 
